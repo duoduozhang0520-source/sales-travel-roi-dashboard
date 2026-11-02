@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-10-19",
+  "generatedAt": "2026-11-02",
   "source": "飞书多维表格：分贝通明细全年",
-  "period": "2026年1-9月",
+  "period": "2026年1-10月",
   "notes": {
     "expense": "企业支付净额，全状态正负冲抵",
-    "collection": "城市经理回款与目标数据当前覆盖1–7月，8、9月待更新",
-    "quota": "1–4月使用月度额度；5–7月使用完整季度额度；8、9月按8–10月季度额度÷3×2折算"
+    "collection": "城市经理回款与目标数据当前覆盖1–7月，8–10月待更新",
+    "quota": "1–4月使用月度额度；5–7月使用完整季度额度；8–10月按8–10月季度额度全额折算"
   },
   "summary": {
-    "people": 24,
-    "expensePeople": 23,
+    "people": 25,
+    "expensePeople": 24,
     "directPeople": 13,
-    "totalActual": 631280.05,
-    "travelActual": 566046.85,
-    "carActual": 65233.2,
+    "totalActual": 716848.05,
+    "travelActual": 641925.6,
+    "carActual": 74922.45,
     "collection": 26164895.0,
     "target": 32530224.0,
     "achievement": 0.8043256941606058,
@@ -21,21 +21,21 @@
     "expenseRate": 0.018527841216255597,
     "highRisk": 1,
     "efficient": 1,
-    "periodTravelQuota": 624000.0,
-    "periodCarQuota": 93400.0,
-    "periodTotalQuota": 717400.0,
-    "periodTravelRemaining": 57953.15,
-    "periodCarRemaining": 28166.8,
-    "periodRemaining": 86119.95,
+    "periodTravelQuota": 710000.0,
+    "periodCarQuota": 104300.0,
+    "periodTotalQuota": 814300.0,
+    "periodTravelRemaining": 68074.4,
+    "periodCarRemaining": 29377.55,
+    "periodRemaining": 97451.95,
     "q2TravelQuota": 234000.0,
     "q2CarQuota": 32700.0,
     "q2TotalQuota": 266700.0,
     "q2Actual": 229063.86,
     "q2Remaining": 37636.14,
     "q2Usage": 0.858882114735658,
-    "periodTravelUsage": 0.9071263621794872,
-    "periodCarUsage": 0.6984282655246252,
-    "periodUsage": 0.8799554641761919
+    "periodTravelUsage": 0.9041205633802817,
+    "periodCarUsage": 0.718336049856184,
+    "periodUsage": 0.8803242662409432
   },
   "monthlySummary": [
     {
@@ -145,118 +145,130 @@
       "target": null,
       "achievement": null,
       "roi": null
+    },
+    {
+      "month": "10月",
+      "travelActual": 75878.75,
+      "carActual": 9689.25,
+      "totalActual": 85568.0,
+      "travelQuota": 86000.0,
+      "carQuota": 10900.0,
+      "collection": null,
+      "target": null,
+      "achievement": null,
+      "roi": null
     }
   ],
   "areaSummary": [
     {
       "area": "东部大区",
       "people": 5,
-      "travelActual": 119530.31,
-      "carActual": 12838.65,
-      "totalActual": 132368.96,
-      "periodTravelQuota": 130000.0,
-      "periodCarQuota": 19800.0,
-      "periodTotalQuota": 149800.0,
-      "periodTravelRemaining": 10469.69,
-      "periodCarRemaining": 6961.35,
-      "periodRemaining": 17431.04,
+      "travelActual": 136591.55,
+      "carActual": 14732.43,
+      "totalActual": 151323.98,
+      "periodTravelQuota": 148000.0,
+      "periodCarQuota": 22000.0,
+      "periodTotalQuota": 170000.0,
+      "periodTravelRemaining": 11408.45,
+      "periodCarRemaining": 7267.57,
+      "periodRemaining": 18676.02,
       "q2TravelQuota": 48000.0,
       "q2CarQuota": 6600.0,
       "q2TotalQuota": 54600.0,
       "q2Actual": 41575.19,
       "q2Remaining": 13024.81,
       "q2Usage": 0.7614503663003663,
-      "periodTravelUsage": 0.919463923076923,
-      "periodCarUsage": 0.6484166666666666,
-      "periodUsage": 0.8836379172229639
+      "periodTravelUsage": 0.9229158783783783,
+      "periodCarUsage": 0.6696559090909091,
+      "periodUsage": 0.8901410588235295
     },
     {
       "area": "北部大区",
       "people": 5,
-      "travelActual": 151747.42,
-      "carActual": 18537.76,
-      "totalActual": 170285.18,
-      "periodTravelQuota": 160000.0,
-      "periodCarQuota": 25500.0,
-      "periodTotalQuota": 185500.0,
-      "periodTravelRemaining": 8252.58,
-      "periodCarRemaining": 6962.24,
-      "periodRemaining": 15214.82,
+      "travelActual": 168447.42,
+      "carActual": 21282.03,
+      "totalActual": 189729.45,
+      "periodTravelQuota": 182000.0,
+      "periodCarQuota": 28400.0,
+      "periodTotalQuota": 210400.0,
+      "periodTravelRemaining": 13552.58,
+      "periodCarRemaining": 7117.97,
+      "periodRemaining": 20670.55,
       "q2TravelQuota": 60000.0,
       "q2CarQuota": 8700.0,
       "q2TotalQuota": 68700.0,
       "q2Actual": 63531.49,
       "q2Remaining": 5168.51,
       "q2Usage": 0.9247669577874817,
-      "periodTravelUsage": 0.9484213750000001,
-      "periodCarUsage": 0.7269709803921568,
-      "periodUsage": 0.9179794070080862
+      "periodTravelUsage": 0.9255352747252747,
+      "periodCarUsage": 0.7493672535211268,
+      "periodUsage": 0.9017559410646389
     },
     {
       "area": "南部大区",
       "people": 7,
-      "travelActual": 106806.78,
-      "carActual": 14388.97,
-      "totalActual": 121195.75,
-      "periodTravelQuota": 154000.0,
-      "periodCarQuota": 22300.0,
-      "periodTotalQuota": 176300.0,
-      "periodTravelRemaining": 47193.22,
-      "periodCarRemaining": 7911.03,
-      "periodRemaining": 55104.25,
+      "travelActual": 120703.28,
+      "carActual": 15641.29,
+      "totalActual": 136344.57,
+      "periodTravelQuota": 176000.0,
+      "periodCarQuota": 25000.0,
+      "periodTotalQuota": 201000.0,
+      "periodTravelRemaining": 55296.72,
+      "periodCarRemaining": 9358.71,
+      "periodRemaining": 64655.43,
       "q2TravelQuota": 60000.0,
       "q2CarQuota": 8100.0,
       "q2TotalQuota": 68100.0,
       "q2Actual": 44039.59,
       "q2Remaining": 24060.41,
       "q2Usage": 0.6466900146842878,
-      "periodTravelUsage": 0.6935505194805195,
-      "periodCarUsage": 0.6452452914798206,
-      "periodUsage": 0.6874404424276801
+      "periodTravelUsage": 0.685814090909091,
+      "periodCarUsage": 0.6256516000000001,
+      "periodUsage": 0.6783311940298508
     },
     {
       "area": "西部大区",
-      "people": 5,
-      "travelActual": 145792.06,
-      "carActual": 16923.77,
-      "totalActual": 162715.83,
-      "periodTravelQuota": 126000.0,
-      "periodCarQuota": 19500.0,
-      "periodTotalQuota": 145500.0,
-      "periodTravelRemaining": -19792.06,
-      "periodCarRemaining": 2576.23,
-      "periodRemaining": -17215.83,
+      "people": 6,
+      "travelActual": 161300.89,
+      "carActual": 19299.62,
+      "totalActual": 180600.51,
+      "periodTravelQuota": 144000.0,
+      "periodCarQuota": 21900.0,
+      "periodTotalQuota": 165900.0,
+      "periodTravelRemaining": -17300.89,
+      "periodCarRemaining": 2600.38,
+      "periodRemaining": -14700.51,
       "q2TravelQuota": 48000.0,
       "q2CarQuota": 7200.0,
       "q2TotalQuota": 55200.0,
       "q2Actual": 64375.17,
       "q2Remaining": -9175.17,
       "q2Usage": 1.166216847826087,
-      "periodTravelUsage": 1.1570798412698413,
-      "periodCarUsage": 0.867885641025641,
-      "periodUsage": 1.1183218556701031
+      "periodTravelUsage": 1.1201450694444446,
+      "periodCarUsage": 0.8812611872146118,
+      "periodUsage": 1.0886106690777577
     },
     {
       "area": "部门负责人",
       "people": 2,
-      "travelActual": 42170.28,
-      "carActual": 2544.05,
-      "totalActual": 44714.33,
-      "periodTravelQuota": 54000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 60300.0,
-      "periodTravelRemaining": 11829.72,
-      "periodCarRemaining": 3755.95,
-      "periodRemaining": 15585.67,
+      "travelActual": 54882.46,
+      "carActual": 3967.08,
+      "totalActual": 58849.54,
+      "periodTravelQuota": 60000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 67000.0,
+      "periodTravelRemaining": 5117.54,
+      "periodCarRemaining": 3032.92,
+      "periodRemaining": 8150.46,
       "q2TravelQuota": 18000.0,
       "q2CarQuota": 2100.0,
       "q2TotalQuota": 20100.0,
       "q2Actual": 15542.42,
       "q2Remaining": 4557.58,
       "q2Usage": 0.7732547263681592,
-      "periodTravelUsage": 0.7809311111111111,
-      "periodCarUsage": 0.40381746031746035,
-      "periodUsage": 0.7415311774461029
+      "periodTravelUsage": 0.9147076666666667,
+      "periodCarUsage": 0.5667257142857143,
+      "periodUsage": 0.8783513432835821
     }
   ],
   "people": [
@@ -273,15 +285,15 @@
       "totalActual": 12962.52,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 0.3609193333333333,
-      "periodCarUsage": 0.47443111111111114,
-      "periodUsage": 0.3757252173913044,
-      "periodTravelRemaining": 19172.42,
-      "periodCarRemaining": 2365.06,
-      "periodRemaining": 21537.48,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 0.31845823529411765,
+      "periodCarUsage": 0.42698800000000003,
+      "periodUsage": 0.3323723076923077,
+      "periodTravelRemaining": 23172.42,
+      "periodCarRemaining": 2865.06,
+      "periodRemaining": 26037.48,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 2917.28,
@@ -387,6 +399,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.0,
           "carUsage": 0.0
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.0,
+          "carUsage": 0.0
         }
       ],
       "collectionMonthly": [
@@ -440,6 +462,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -530,20 +558,20 @@
       "category": "高费用低回款",
       "risk": "高",
       "riskScore": 7,
-      "travelActual": 27297.5,
-      "carActual": 3643.79,
-      "totalActual": 30941.29,
+      "travelActual": 30570.0,
+      "carActual": 3932.45,
+      "totalActual": 34502.45,
       "janAprTravelQuota": 6000.0,
       "janAprCarQuota": 1000.0,
-      "periodTravelQuota": 26000.0,
-      "periodCarQuota": 3500.0,
-      "periodTotalQuota": 29500.0,
-      "periodTravelUsage": 1.0499038461538461,
-      "periodCarUsage": 1.0410828571428572,
-      "periodUsage": 1.0488572881355933,
-      "periodTravelRemaining": -1297.5,
-      "periodCarRemaining": -143.79,
-      "periodRemaining": -1441.29,
+      "periodTravelQuota": 30000.0,
+      "periodCarQuota": 4000.0,
+      "periodTotalQuota": 34000.0,
+      "periodTravelUsage": 1.019,
+      "periodCarUsage": 0.9831125,
+      "periodUsage": 1.0147779411764706,
+      "periodTravelRemaining": -570.0,
+      "periodCarRemaining": 67.55,
+      "periodRemaining": -502.45,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 14737.5,
@@ -649,6 +677,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.7725,
           "carUsage": 1.41686
+        },
+        {
+          "month": "10月",
+          "travelActual": 3272.5,
+          "carActual": 288.66,
+          "totalActual": 3561.16,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.818125,
+          "carUsage": 0.57732
         }
       ],
       "collectionMonthly": [
@@ -702,6 +740,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -769,21 +813,21 @@
           "value": 28
         }
       ],
-      "recordCount": 289,
-      "averagePerRecord": 107.06328719723183,
+      "recordCount": 325,
+      "averagePerRecord": 106.1613846153846,
       "negativeRecordCount": 6,
       "negativeAmount": 1818.0,
       "cityCount": 8,
       "routeCount": 27,
       "byType": {
         "国内机票": 7779.0,
-        "酒店": 11669.0,
-        "火车": 7849.5,
-        "用车": 3643.79
+        "酒店": 13478.0,
+        "火车": 9313.0,
+        "用车": 3932.45
       },
       "tags": [
         "回款低于70%",
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -800,15 +844,15 @@
       "totalActual": 20354.64,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 0.6057966666666665,
-      "periodCarUsage": 0.4846088888888889,
-      "periodUsage": 0.5899895652173913,
-      "periodTravelRemaining": 11826.1,
-      "periodCarRemaining": 2319.26,
-      "periodRemaining": 14145.36,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 0.5345264705882352,
+      "periodCarUsage": 0.43614800000000004,
+      "periodUsage": 0.5219138461538462,
+      "periodTravelRemaining": 15826.1,
+      "periodCarRemaining": 2819.26,
+      "periodRemaining": 18645.36,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 4756.52,
@@ -914,6 +958,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.08,
           "carUsage": 0.35204
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.0,
+          "carUsage": 0.0
         }
       ],
       "collectionMonthly": [
@@ -967,6 +1021,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -1063,9 +1123,9 @@
       "totalActual": 0.0,
       "janAprTravelQuota": 0,
       "janAprCarQuota": 0,
-      "periodTravelQuota": 0.0,
-      "periodCarQuota": 0.0,
-      "periodTotalQuota": 0.0,
+      "periodTravelQuota": 0,
+      "periodCarQuota": 0,
+      "periodTotalQuota": 0,
       "periodTravelUsage": null,
       "periodCarUsage": null,
       "periodUsage": null,
@@ -1177,6 +1237,16 @@
           "carQuota": 0.0,
           "travelUsage": null,
           "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
         }
       ],
       "collectionMonthly": [
@@ -1233,6 +1303,12 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [],
@@ -1257,20 +1333,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 39018.25,
-      "carActual": 3729.12,
-      "totalActual": 42747.37,
+      "travelActual": 44193.49,
+      "carActual": 4415.8,
+      "totalActual": 48609.29,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 1.3006083333333331,
-      "periodCarUsage": 0.8286933333333334,
-      "periodUsage": 1.2390542028985505,
-      "periodTravelRemaining": -9018.25,
-      "periodCarRemaining": 770.88,
-      "periodRemaining": -8247.37,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 1.2998085294117645,
+      "periodCarUsage": 0.8831600000000001,
+      "periodUsage": 1.2463920512820512,
+      "periodTravelRemaining": -10193.49,
+      "periodCarRemaining": 584.2,
+      "periodRemaining": -9609.29,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 13032.74,
@@ -1376,6 +1452,16 @@
           "carQuota": 500.0,
           "travelUsage": 1.136855,
           "carUsage": 0.9769200000000001
+        },
+        {
+          "month": "10月",
+          "travelActual": 5175.24,
+          "carActual": 686.68,
+          "totalActual": 5861.92,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 1.29381,
+          "carUsage": 1.3733600000000001
         }
       ],
       "collectionMonthly": [
@@ -1429,6 +1515,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -1496,20 +1588,20 @@
           "value": 7
         }
       ],
-      "recordCount": 405,
-      "averagePerRecord": 105.54906172839505,
+      "recordCount": 459,
+      "averagePerRecord": 105.90259259259258,
       "negativeRecordCount": 5,
       "negativeAmount": 583.65,
       "cityCount": 26,
       "routeCount": 68,
       "byType": {
         "国内机票": 5391.0,
-        "酒店": 24662.75,
-        "火车": 8964.5,
-        "用车": 3729.12
+        "酒店": 27387.49,
+        "火车": 11415.0,
+        "用车": 4415.8
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -1521,20 +1613,20 @@
       "category": "高效型",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 10542.11,
-      "carActual": 1648.74,
-      "totalActual": 12190.85,
+      "travelActual": 11527.11,
+      "carActual": 1896.9,
+      "totalActual": 13424.01,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 0.35140366666666667,
-      "periodCarUsage": 0.3663866666666667,
-      "periodUsage": 0.3533579710144928,
-      "periodTravelRemaining": 19457.89,
-      "periodCarRemaining": 2851.26,
-      "periodRemaining": 22309.15,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 0.3390326470588235,
+      "periodCarUsage": 0.37938,
+      "periodUsage": 0.34420538461538464,
+      "periodTravelRemaining": 22472.89,
+      "periodCarRemaining": 3103.1,
+      "periodRemaining": 25575.99,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 8028.11,
@@ -1640,6 +1732,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.14925,
           "carUsage": 0.74494
+        },
+        {
+          "month": "10月",
+          "travelActual": 985.0,
+          "carActual": 248.16,
+          "totalActual": 1233.16,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.24625,
+          "carUsage": 0.49632
         }
       ],
       "collectionMonthly": [
@@ -1693,6 +1795,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -1760,16 +1868,16 @@
           "value": 9
         }
       ],
-      "recordCount": 93,
-      "averagePerRecord": 131.08440860215055,
-      "negativeRecordCount": 0,
-      "negativeAmount": 0.0,
+      "recordCount": 112,
+      "averagePerRecord": 119.85723214285714,
+      "negativeRecordCount": 1,
+      "negativeAmount": 45.0,
       "cityCount": 10,
       "routeCount": 24,
       "byType": {
-        "酒店": 3618.28,
-        "火车": 1708.5,
-        "用车": 1648.74,
+        "酒店": 4345.28,
+        "火车": 1966.5,
+        "用车": 1896.9,
         "国内机票": 5215.33
       },
       "tags": [
@@ -1784,20 +1892,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 37743.38,
-      "carActual": 4160.36,
-      "totalActual": 41903.74,
+      "travelActual": 44877.38,
+      "carActual": 4990.28,
+      "totalActual": 49867.66,
       "janAprTravelQuota": 16000.0,
       "janAprCarQuota": 2800.0,
-      "periodTravelQuota": 40000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 46300.0,
-      "periodTravelUsage": 0.9435845000000002,
-      "periodCarUsage": 0.6603746031746032,
-      "periodUsage": 0.9050483801295898,
-      "periodTravelRemaining": 2256.62,
-      "periodCarRemaining": 2139.64,
-      "periodRemaining": 4396.26,
+      "periodTravelQuota": 46000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 53000.0,
+      "periodTravelUsage": 0.9755952173913045,
+      "periodCarUsage": 0.7128971428571428,
+      "periodUsage": 0.9408992452830189,
+      "periodTravelRemaining": 1122.62,
+      "periodCarRemaining": 2009.72,
+      "periodRemaining": 3132.34,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 9750.04,
@@ -1903,6 +2011,16 @@
           "carQuota": 700.0,
           "travelUsage": 0.933,
           "carUsage": 1.1263999999999998
+        },
+        {
+          "month": "10月",
+          "travelActual": 7134.0,
+          "carActual": 829.92,
+          "totalActual": 7963.92,
+          "travelQuota": 6000.0,
+          "carQuota": 700.0,
+          "travelUsage": 1.189,
+          "carUsage": 1.1855999999999998
         }
       ],
       "collectionMonthly": [
@@ -1959,6 +2077,12 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
@@ -1968,11 +2092,11 @@
         },
         {
           "name": "广州市",
-          "value": 6986.47
+          "value": 7886.47
         },
         {
           "name": "深圳市",
-          "value": 6198.65
+          "value": 7358.65
         },
         {
           "name": "武汉市",
@@ -1993,16 +2117,16 @@
           "value": 3954.5
         },
         {
+          "name": "巴中市-深圳市",
+          "value": 2290.0
+        },
+        {
           "name": "深圳市-长沙市",
           "value": 2137.0
         },
         {
           "name": "长沙市-广州市",
           "value": 1771.0
-        },
-        {
-          "name": "长沙市-深圳市",
-          "value": 1738.0
         }
       ],
       "topRoutesByCount": [
@@ -2023,20 +2147,20 @@
           "value": 11
         }
       ],
-      "recordCount": 288,
-      "averagePerRecord": 145.49909722222225,
+      "recordCount": 340,
+      "averagePerRecord": 146.66958823529413,
       "negativeRecordCount": 4,
       "negativeAmount": 749.0,
       "cityCount": 20,
-      "routeCount": 55,
+      "routeCount": 56,
       "byType": {
-        "国内机票": 5649.0,
-        "酒店": 14668.88,
-        "火车": 17425.5,
-        "用车": 4160.36
+        "国内机票": 7709.0,
+        "酒店": 17910.88,
+        "火车": 19257.5,
+        "用车": 4990.28
       },
       "tags": [
-        "1–9月额度预警",
+        "1–10月额度预警",
         "到访城市多"
       ]
     },
@@ -2048,20 +2172,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 997.05,
-      "carActual": 542.41,
-      "totalActual": 1539.46,
+      "travelActual": 5712.25,
+      "carActual": 1721.96,
+      "totalActual": 7434.21,
       "janAprTravelQuota": 0,
       "janAprCarQuota": 0,
-      "periodTravelQuota": 0.0,
-      "periodCarQuota": 0.0,
-      "periodTotalQuota": 0.0,
+      "periodTravelQuota": 0,
+      "periodCarQuota": 0,
+      "periodTotalQuota": 0,
       "periodTravelUsage": null,
       "periodCarUsage": null,
       "periodUsage": null,
-      "periodTravelRemaining": -997.05,
-      "periodCarRemaining": -542.41,
-      "periodRemaining": -1539.46,
+      "periodTravelRemaining": -5712.25,
+      "periodCarRemaining": -1721.96,
+      "periodRemaining": -7434.21,
       "q2TravelQuota": 0,
       "q2CarQuota": 0,
       "q2TravelActual": 0.0,
@@ -2167,6 +2291,16 @@
           "carQuota": 0.0,
           "travelUsage": null,
           "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 4715.2,
+          "carActual": 1179.55,
+          "totalActual": 5894.75,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
         }
       ],
       "collectionMonthly": [
@@ -2220,6 +2354,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -2279,16 +2419,16 @@
           "value": 1
         }
       ],
-      "recordCount": 25,
-      "averagePerRecord": 61.5784,
+      "recordCount": 78,
+      "averagePerRecord": 95.31038461538462,
       "negativeRecordCount": 0,
       "negativeAmount": 0.0,
       "cityCount": 4,
       "routeCount": 7,
       "byType": {
-        "用车": 542.41,
-        "酒店": 657.05,
-        "火车": 340.0
+        "用车": 1721.96,
+        "酒店": 4731.25,
+        "火车": 981.0
       },
       "tags": [
         "到访城市多"
@@ -2421,6 +2561,16 @@
           "carQuota": 0.0,
           "travelUsage": null,
           "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
         }
       ],
       "collectionMonthly": [
@@ -2474,6 +2624,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -2549,7 +2705,7 @@
         "用车": 399.48
       },
       "tags": [
-        "1–9月额度预警",
+        "1–10月额度预警",
         "到访城市多"
       ]
     },
@@ -2561,20 +2717,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 21456.5,
-      "carActual": 2802.29,
-      "totalActual": 24258.79,
+      "travelActual": 22881.0,
+      "carActual": 2958.26,
+      "totalActual": 25839.26,
       "janAprTravelQuota": 0.0,
       "janAprCarQuota": 0.0,
-      "periodTravelQuota": 20000.0,
-      "periodCarQuota": 2500.0,
-      "periodTotalQuota": 22500.0,
-      "periodTravelUsage": 1.072825,
-      "periodCarUsage": 1.120916,
-      "periodUsage": 1.0781684444444444,
-      "periodTravelRemaining": -1456.5,
-      "periodCarRemaining": -302.29,
-      "periodRemaining": -1758.79,
+      "periodTravelQuota": 24000.0,
+      "periodCarQuota": 3000.0,
+      "periodTotalQuota": 27000.0,
+      "periodTravelUsage": 0.953375,
+      "periodCarUsage": 0.9860866666666666,
+      "periodUsage": 0.9570096296296295,
+      "periodTravelRemaining": 1119.0,
+      "periodCarRemaining": 41.74,
+      "periodRemaining": 1160.74,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 13088.0,
@@ -2680,6 +2836,16 @@
           "carQuota": 500.0,
           "travelUsage": 1.4805,
           "carUsage": 1.6197000000000001
+        },
+        {
+          "month": "10月",
+          "travelActual": 1424.5,
+          "carActual": 155.97,
+          "totalActual": 1580.47,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.356125,
+          "carUsage": 0.31194
         }
       ],
       "collectionMonthly": [
@@ -2733,6 +2899,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -2800,20 +2972,20 @@
           "value": 17
         }
       ],
-      "recordCount": 233,
-      "averagePerRecord": 104.11497854077254,
-      "negativeRecordCount": 8,
-      "negativeAmount": 876.0,
+      "recordCount": 249,
+      "averagePerRecord": 103.77212851405622,
+      "negativeRecordCount": 10,
+      "negativeAmount": 939.0,
       "cityCount": 21,
       "routeCount": 44,
       "byType": {
-        "酒店": 10260.0,
-        "火车": 5966.5,
-        "用车": 2802.29,
+        "酒店": 11176.0,
+        "火车": 6475.0,
+        "用车": 2958.26,
         "国内机票": 5230.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度预警",
         "到访城市多"
       ]
     },
@@ -2825,20 +2997,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 678.5,
-      "carActual": 170.14,
-      "totalActual": 848.64,
+      "travelActual": 4913.5,
+      "carActual": 640.67,
+      "totalActual": 5554.17,
       "janAprTravelQuota": 0,
       "janAprCarQuota": 0,
-      "periodTravelQuota": 0.0,
-      "periodCarQuota": 0.0,
-      "periodTotalQuota": 0.0,
+      "periodTravelQuota": 0,
+      "periodCarQuota": 0,
+      "periodTotalQuota": 0,
       "periodTravelUsage": null,
       "periodCarUsage": null,
       "periodUsage": null,
-      "periodTravelRemaining": -678.5,
-      "periodCarRemaining": -170.14,
-      "periodRemaining": -848.64,
+      "periodTravelRemaining": -4913.5,
+      "periodCarRemaining": -640.67,
+      "periodRemaining": -5554.17,
       "q2TravelQuota": 0,
       "q2CarQuota": 0,
       "q2TravelActual": 0.0,
@@ -2944,6 +3116,16 @@
           "carQuota": 0.0,
           "travelUsage": null,
           "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 4235.0,
+          "carActual": 470.53,
+          "totalActual": 4705.53,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
         }
       ],
       "collectionMonthly": [
@@ -3000,16 +3182,26 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
         {
-          "name": "福州市",
-          "value": 375.0
+          "name": "厦门市",
+          "value": 1253.5
         },
         {
-          "name": "厦门市",
-          "value": 224.5
+          "name": "成都市",
+          "value": 820.0
+        },
+        {
+          "name": "福州市",
+          "value": 375.0
         },
         {
           "name": "泉州市",
@@ -3022,20 +3214,20 @@
       ],
       "topRoutes": [
         {
+          "name": "成都市-厦门市",
+          "value": 1029.0
+        },
+        {
+          "name": "厦门市-成都市",
+          "value": 820.0
+        },
+        {
           "name": "福州市-厦门市",
           "value": 100.0
         },
         {
           "name": "泉州市-泉州市",
           "value": 90.44
-        },
-        {
-          "name": "漳州市-厦门市",
-          "value": 85.5
-        },
-        {
-          "name": "漳州市-漳州市",
-          "value": 79.7
         }
       ],
       "topRoutesByCount": [
@@ -3056,16 +3248,17 @@
           "value": 2
         }
       ],
-      "recordCount": 21,
-      "averagePerRecord": 40.41142857142857,
+      "recordCount": 54,
+      "averagePerRecord": 102.855,
       "negativeRecordCount": 2,
       "negativeAmount": 18.5,
-      "cityCount": 4,
-      "routeCount": 8,
+      "cityCount": 5,
+      "routeCount": 10,
       "byType": {
-        "酒店": 313.0,
-        "火车": 365.5,
-        "用车": 170.14
+        "酒店": 2359.0,
+        "火车": 705.5,
+        "用车": 640.67,
+        "国内机票": 1849.0
       },
       "tags": [
         "到访城市多"
@@ -3084,15 +3277,15 @@
       "totalActual": 9168.06,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 0.27416666666666667,
-      "periodCarUsage": 0.2095688888888889,
-      "periodUsage": 0.26574086956521736,
-      "periodTravelRemaining": 21775.0,
-      "periodCarRemaining": 3556.94,
-      "periodRemaining": 25331.94,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 0.24191176470588235,
+      "periodCarUsage": 0.188612,
+      "periodUsage": 0.23507846153846151,
+      "periodTravelRemaining": 25775.0,
+      "periodCarRemaining": 4056.94,
+      "periodRemaining": 29831.94,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 2761.0,
@@ -3198,6 +3391,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.0,
           "carUsage": 0.0
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.0,
+          "carUsage": 0.0
         }
       ],
       "collectionMonthly": [
@@ -3251,6 +3454,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -3342,20 +3551,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 37351.98,
-      "carActual": 5317.07,
-      "totalActual": 42669.05,
+      "travelActual": 40903.92,
+      "carActual": 6054.85,
+      "totalActual": 46958.77,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2200.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 5700.0,
-      "periodTotalQuota": 35700.0,
-      "periodTravelUsage": 1.245066,
-      "periodCarUsage": 0.9328192982456139,
-      "periodUsage": 1.1952114845938375,
-      "periodTravelRemaining": -7351.98,
-      "periodCarRemaining": 382.93,
-      "periodRemaining": -6969.05,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 6400.0,
+      "periodTotalQuota": 40400.0,
+      "periodTravelUsage": 1.2030564705882354,
+      "periodCarUsage": 0.9460703125,
+      "periodUsage": 1.162345792079208,
+      "periodTravelRemaining": -6903.92,
+      "periodCarRemaining": 345.15,
+      "periodRemaining": -6558.77,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 15958.78,
@@ -3461,6 +3670,16 @@
           "carQuota": 700.0,
           "travelUsage": 1.04742,
           "carUsage": 1.4778571428571428
+        },
+        {
+          "month": "10月",
+          "travelActual": 3551.94,
+          "carActual": 737.78,
+          "totalActual": 4289.72,
+          "travelQuota": 4000.0,
+          "carQuota": 700.0,
+          "travelUsage": 0.887985,
+          "carUsage": 1.0539714285714288
         }
       ],
       "collectionMonthly": [
@@ -3514,6 +3733,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -3581,20 +3806,20 @@
           "value": 30
         }
       ],
-      "recordCount": 474,
-      "averagePerRecord": 90.01909282700423,
-      "negativeRecordCount": 11,
-      "negativeAmount": 948.52,
+      "recordCount": 533,
+      "averagePerRecord": 88.10275797373359,
+      "negativeRecordCount": 12,
+      "negativeAmount": 1011.02,
       "cityCount": 36,
       "routeCount": 103,
       "byType": {
-        "酒店": 18218.22,
-        "火车": 11600.5,
-        "用车": 5317.07,
+        "酒店": 20117.66,
+        "火车": 13253.0,
+        "用车": 6054.85,
         "国内机票": 7533.26
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -3606,20 +3831,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 38765.21,
-      "carActual": 4022.06,
-      "totalActual": 42787.27,
+      "travelActual": 45893.21,
+      "carActual": 4857.45,
+      "totalActual": 50750.66,
       "janAprTravelQuota": 16000.0,
       "janAprCarQuota": 2800.0,
-      "periodTravelQuota": 40000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 46300.0,
-      "periodTravelUsage": 0.96913025,
-      "periodCarUsage": 0.6384222222222221,
-      "periodUsage": 0.9241311015118789,
-      "periodTravelRemaining": 1234.79,
-      "periodCarRemaining": 2277.94,
-      "periodRemaining": 3512.73,
+      "periodTravelQuota": 46000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 53000.0,
+      "periodTravelUsage": 0.9976784782608695,
+      "periodCarUsage": 0.6939214285714286,
+      "periodUsage": 0.9575596226415094,
+      "periodTravelRemaining": 106.79,
+      "periodCarRemaining": 2142.55,
+      "periodRemaining": 2249.34,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 13890.03,
@@ -3725,6 +3950,16 @@
           "carQuota": 700.0,
           "travelUsage": 0.8333466666666667,
           "carUsage": 1.181
+        },
+        {
+          "month": "10月",
+          "travelActual": 7128.0,
+          "carActual": 835.39,
+          "totalActual": 7963.39,
+          "travelQuota": 6000.0,
+          "carQuota": 700.0,
+          "travelUsage": 1.188,
+          "carUsage": 1.1934142857142858
         }
       ],
       "collectionMonthly": [
@@ -3781,6 +4016,12 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
@@ -3790,7 +4031,7 @@
         },
         {
           "name": "济南市",
-          "value": 7059.01
+          "value": 8309.01
         },
         {
           "name": "成都市",
@@ -3811,12 +4052,12 @@
       ],
       "topRoutes": [
         {
-          "name": "三亚市-济南市",
-          "value": 1540.0
+          "name": "成都市-济南市",
+          "value": 2780.0
         },
         {
-          "name": "成都市-济南市",
-          "value": 1530.0
+          "name": "三亚市-济南市",
+          "value": 1540.0
         },
         {
           "name": "贵阳市-济南市",
@@ -3845,20 +4086,20 @@
           "value": 9
         }
       ],
-      "recordCount": 372,
-      "averagePerRecord": 115.01954301075268,
+      "recordCount": 418,
+      "averagePerRecord": 121.41306220095693,
       "negativeRecordCount": 3,
       "negativeAmount": 961.0,
       "cityCount": 27,
       "routeCount": 68,
       "byType": {
-        "酒店": 23669.21,
-        "火车": 8647.0,
-        "用车": 4022.06,
-        "国内机票": 6449.0
+        "酒店": 28336.21,
+        "火车": 9858.0,
+        "用车": 4857.45,
+        "国内机票": 7699.0
       },
       "tags": [
-        "1–9月额度预警",
+        "1–10月额度预警",
         "到访城市多"
       ]
     },
@@ -3870,20 +4111,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 51253.86,
-      "carActual": 4762.1,
-      "totalActual": 56015.96,
+      "travelActual": 57269.59,
+      "carActual": 5628.86,
+      "totalActual": 62898.45,
       "janAprTravelQuota": 16000.0,
       "janAprCarQuota": 2800.0,
-      "periodTravelQuota": 40000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 46300.0,
-      "periodTravelUsage": 1.2813465,
-      "periodCarUsage": 0.7558888888888889,
-      "periodUsage": 1.2098479481641469,
-      "periodTravelRemaining": -11253.86,
-      "periodCarRemaining": 1537.9,
-      "periodRemaining": -9715.96,
+      "periodTravelQuota": 46000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 53000.0,
+      "periodTravelUsage": 1.2449910869565217,
+      "periodCarUsage": 0.8041228571428573,
+      "periodUsage": 1.1867632075471697,
+      "periodTravelRemaining": -11269.59,
+      "periodCarRemaining": 1371.14,
+      "periodRemaining": -9898.45,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 17208.36,
@@ -3989,6 +4230,16 @@
           "carQuota": 700.0,
           "travelUsage": 1.1345833333333333,
           "carUsage": 0.7433857142857143
+        },
+        {
+          "month": "10月",
+          "travelActual": 6015.73,
+          "carActual": 866.76,
+          "totalActual": 6882.49,
+          "travelQuota": 6000.0,
+          "carQuota": 700.0,
+          "travelUsage": 1.0026216666666665,
+          "carUsage": 1.2382285714285715
         }
       ],
       "collectionMonthly": [
@@ -4045,16 +4296,22 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
         {
-          "name": "哈尔滨市",
-          "value": 11068.84
+          "name": "成都市",
+          "value": 12482.39
         },
         {
-          "name": "成都市",
-          "value": 9932.66
+          "name": "哈尔滨市",
+          "value": 12358.84
         },
         {
           "name": "武汉市",
@@ -4062,7 +4319,7 @@
         },
         {
           "name": "呼和浩特市",
-          "value": 4324.77
+          "value": 5044.77
         },
         {
           "name": "巴彦淖尔市",
@@ -4076,19 +4333,19 @@
       "topRoutes": [
         {
           "name": "成都市-哈尔滨市",
-          "value": 4050.0
+          "value": 5340.0
         },
         {
           "name": "哈尔滨市-成都市",
-          "value": 2530.0
+          "value": 3710.0
+        },
+        {
+          "name": "呼和浩特市-成都市",
+          "value": 2449.73
         },
         {
           "name": "西安市-哈尔滨市",
           "value": 2140.0
-        },
-        {
-          "name": "哈尔滨市-贵阳市",
-          "value": 2030.0
         }
       ],
       "topRoutesByCount": [
@@ -4109,20 +4366,20 @@
           "value": 13
         }
       ],
-      "recordCount": 311,
-      "averagePerRecord": 180.1156270096463,
+      "recordCount": 350,
+      "averagePerRecord": 179.70985714285715,
       "negativeRecordCount": 5,
       "negativeAmount": 1770.0,
       "cityCount": 29,
-      "routeCount": 79,
+      "routeCount": 80,
       "byType": {
-        "国内机票": 28850.0,
-        "酒店": 16711.36,
-        "火车": 5692.5,
-        "用车": 4762.1
+        "国内机票": 33409.73,
+        "酒店": 17507.36,
+        "火车": 6352.5,
+        "用车": 5628.86
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -4134,20 +4391,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 33775.0,
-      "carActual": 3807.22,
-      "totalActual": 37582.22,
+      "travelActual": 38054.66,
+      "carActual": 4378.26,
+      "totalActual": 42432.92,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 1.1258333333333332,
-      "periodCarUsage": 0.846048888888889,
-      "periodUsage": 1.0893397101449276,
-      "periodTravelRemaining": -3775.0,
-      "periodCarRemaining": 692.78,
-      "periodRemaining": -3082.22,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 1.119254705882353,
+      "periodCarUsage": 0.8756520000000001,
+      "periodUsage": 1.08802358974359,
+      "periodTravelRemaining": -4054.66,
+      "periodCarRemaining": 621.74,
+      "periodRemaining": -3432.92,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 11326.5,
@@ -4253,6 +4510,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.97325,
           "carUsage": 0.9976799999999999
+        },
+        {
+          "month": "10月",
+          "travelActual": 4279.66,
+          "carActual": 571.04,
+          "totalActual": 4850.7,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 1.069915,
+          "carUsage": 1.1420800000000002
         }
       ],
       "collectionMonthly": [
@@ -4306,6 +4573,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -4373,20 +4646,20 @@
           "value": 34
         }
       ],
-      "recordCount": 518,
-      "averagePerRecord": 72.55254826254827,
-      "negativeRecordCount": 44,
-      "negativeAmount": 3763.39,
+      "recordCount": 583,
+      "averagePerRecord": 72.78373927958835,
+      "negativeRecordCount": 47,
+      "negativeAmount": 4080.89,
       "cityCount": 14,
       "routeCount": 48,
       "byType": {
-        "酒店": 13438.0,
-        "火车": 18647.0,
-        "用车": 3807.22,
+        "酒店": 16078.16,
+        "火车": 20286.5,
+        "用车": 4378.26,
         "国内机票": 1690.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -4517,6 +4790,16 @@
           "carQuota": 0.0,
           "travelUsage": null,
           "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
         }
       ],
       "collectionMonthly": [
@@ -4570,6 +4853,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -4652,20 +4941,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 24684.14,
-      "carActual": 3229.5,
-      "totalActual": 27913.64,
+      "travelActual": 27740.14,
+      "carActual": 3436.61,
+      "totalActual": 31176.75,
       "janAprTravelQuota": 16000.0,
       "janAprCarQuota": 2800.0,
-      "periodTravelQuota": 40000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 46300.0,
-      "periodTravelUsage": 0.6171035,
-      "periodCarUsage": 0.5126190476190476,
-      "periodUsage": 0.6028863930885529,
-      "periodTravelRemaining": 15315.86,
-      "periodCarRemaining": 3070.5,
-      "periodRemaining": 18386.36,
+      "periodTravelQuota": 46000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 53000.0,
+      "periodTravelUsage": 0.6030465217391304,
+      "periodCarUsage": 0.4909442857142857,
+      "periodUsage": 0.5882405660377359,
+      "periodTravelRemaining": 18259.86,
+      "periodCarRemaining": 3563.39,
+      "periodRemaining": 21823.25,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 5252.32,
@@ -4771,6 +5060,16 @@
           "carQuota": 700.0,
           "travelUsage": 0.73275,
           "carUsage": 0.37649999999999995
+        },
+        {
+          "month": "10月",
+          "travelActual": 3056.0,
+          "carActual": 207.11,
+          "totalActual": 3263.11,
+          "travelQuota": 6000.0,
+          "carQuota": 700.0,
+          "travelUsage": 0.5093333333333333,
+          "carUsage": 0.2958714285714286
         }
       ],
       "collectionMonthly": [
@@ -4827,12 +5126,18 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
         {
           "name": "温州市",
-          "value": 12084.17
+          "value": 12944.17
         },
         {
           "name": "北京市",
@@ -4891,17 +5196,17 @@
           "value": 7
         }
       ],
-      "recordCount": 206,
-      "averagePerRecord": 135.5031067961165,
+      "recordCount": 217,
+      "averagePerRecord": 143.67165898617512,
       "negativeRecordCount": 3,
       "negativeAmount": 605.0,
-      "cityCount": 22,
-      "routeCount": 58,
+      "cityCount": 23,
+      "routeCount": 60,
       "byType": {
-        "国内机票": 12083.0,
+        "国内机票": 14173.0,
         "火车": 7388.5,
-        "用车": 3229.5,
-        "酒店": 5212.64
+        "用车": 3436.61,
+        "酒店": 6178.64
       },
       "tags": [
         "到访城市多"
@@ -4915,20 +5220,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 36484.82,
-      "carActual": 4917.68,
-      "totalActual": 41402.5,
+      "travelActual": 38616.82,
+      "carActual": 5502.09,
+      "totalActual": 44118.91,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2200.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 5700.0,
-      "periodTotalQuota": 35700.0,
-      "periodTravelUsage": 1.2161606666666667,
-      "periodCarUsage": 0.8627508771929824,
-      "periodUsage": 1.159733893557423,
-      "periodTravelRemaining": -6484.82,
-      "periodCarRemaining": 782.32,
-      "periodRemaining": -5702.5,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 6400.0,
+      "periodTotalQuota": 40400.0,
+      "periodTravelUsage": 1.1357888235294118,
+      "periodCarUsage": 0.8597015624999998,
+      "periodUsage": 1.0920522277227722,
+      "periodTravelRemaining": -4616.82,
+      "periodCarRemaining": 897.91,
+      "periodRemaining": -3718.91,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 11559.08,
@@ -5034,6 +5339,16 @@
           "carQuota": 700.0,
           "travelUsage": 1.10079,
           "carUsage": 1.1703428571428571
+        },
+        {
+          "month": "10月",
+          "travelActual": 2132.0,
+          "carActual": 584.41,
+          "totalActual": 2716.41,
+          "travelQuota": 4000.0,
+          "carQuota": 700.0,
+          "travelUsage": 0.533,
+          "carUsage": 0.8348714285714285
         }
       ],
       "collectionMonthly": [
@@ -5087,6 +5402,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -5154,20 +5475,20 @@
           "value": 18
         }
       ],
-      "recordCount": 413,
-      "averagePerRecord": 100.24818401937046,
+      "recordCount": 444,
+      "averagePerRecord": 99.36691441441441,
       "negativeRecordCount": 3,
       "negativeAmount": 902.04,
       "cityCount": 24,
       "routeCount": 67,
       "byType": {
-        "酒店": 20601.82,
-        "火车": 9883.0,
-        "用车": 4917.68,
+        "酒店": 21482.82,
+        "火车": 11134.0,
+        "用车": 5502.09,
         "国内机票": 6000.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -5179,20 +5500,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 44321.84,
-      "carActual": 3574.95,
-      "totalActual": 47896.79,
+      "travelActual": 48916.84,
+      "carActual": 4104.41,
+      "totalActual": 53021.25,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 1.4773946666666669,
-      "periodCarUsage": 0.7944333333333332,
-      "periodUsage": 1.3883127536231885,
-      "periodTravelRemaining": -14321.84,
-      "periodCarRemaining": 925.05,
-      "periodRemaining": -13396.79,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 1.4387305882352943,
+      "periodCarUsage": 0.8208819999999998,
+      "periodUsage": 1.3595192307692308,
+      "periodTravelRemaining": -14916.84,
+      "periodCarRemaining": 895.59,
+      "periodRemaining": -14021.25,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 15716.33,
@@ -5298,6 +5619,16 @@
           "carQuota": 500.0,
           "travelUsage": 1.416125,
           "carUsage": 1.1583599999999998
+        },
+        {
+          "month": "10月",
+          "travelActual": 4595.0,
+          "carActual": 529.46,
+          "totalActual": 5124.46,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 1.14875,
+          "carUsage": 1.0589199999999999
         }
       ],
       "collectionMonthly": [
@@ -5354,6 +5685,12 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
@@ -5367,7 +5704,7 @@
         },
         {
           "name": "杭州市",
-          "value": 5166.57
+          "value": 5956.57
         },
         {
           "name": "上虞区",
@@ -5418,20 +5755,20 @@
           "value": 14
         }
       ],
-      "recordCount": 422,
-      "averagePerRecord": 113.49950236966825,
-      "negativeRecordCount": 9,
-      "negativeAmount": 2991.28,
-      "cityCount": 22,
-      "routeCount": 71,
+      "recordCount": 468,
+      "averagePerRecord": 113.29326923076923,
+      "negativeRecordCount": 11,
+      "negativeAmount": 3087.28,
+      "cityCount": 23,
+      "routeCount": 73,
       "byType": {
-        "酒店": 23697.34,
-        "火车": 15864.5,
-        "用车": 3574.95,
-        "国内机票": 4760.0
+        "酒店": 25231.34,
+        "火车": 16995.5,
+        "用车": 4104.41,
+        "国内机票": 6690.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
       ]
     },
@@ -5443,20 +5780,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 34243.78,
-      "carActual": 3800.14,
-      "totalActual": 38043.92,
+      "travelActual": 38407.78,
+      "carActual": 4334.64,
+      "totalActual": 42742.42,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 1.1414593333333334,
-      "periodCarUsage": 0.8444755555555555,
-      "periodUsage": 1.1027223188405797,
-      "periodTravelRemaining": -4243.78,
-      "periodCarRemaining": 699.86,
-      "periodRemaining": -3543.92,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 1.129640588235294,
+      "periodCarUsage": 0.8669279999999999,
+      "periodUsage": 1.095959487179487,
+      "periodTravelRemaining": -4407.78,
+      "periodCarRemaining": 665.36,
+      "periodRemaining": -3742.42,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 11746.64,
@@ -5562,6 +5899,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.939,
           "carUsage": 0.9079599999999999
+        },
+        {
+          "month": "10月",
+          "travelActual": 4164.0,
+          "carActual": 534.5,
+          "totalActual": 4698.5,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 1.041,
+          "carUsage": 1.069
         }
       ],
       "collectionMonthly": [
@@ -5615,6 +5962,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -5682,21 +6035,239 @@
           "value": 19
         }
       ],
-      "recordCount": 490,
-      "averagePerRecord": 77.64065306122448,
+      "recordCount": 555,
+      "averagePerRecord": 77.01336936936937,
       "negativeRecordCount": 18,
       "negativeAmount": 1511.0,
       "cityCount": 18,
       "routeCount": 55,
       "byType": {
-        "酒店": 17241.28,
-        "火车": 14332.5,
-        "用车": 3800.14,
+        "酒店": 19377.28,
+        "火车": 16360.5,
+        "用车": 4334.64,
         "国内机票": 2670.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度超额",
         "到访城市多"
+      ]
+    },
+    {
+      "name": "胡佳",
+      "department": "光合新知-入校项目组/智课团队/渠道业务部/西部战区",
+      "area": "西部大区",
+      "roleType": "其他/历史人员",
+      "category": "非直接回款角色",
+      "risk": "低",
+      "riskScore": 0,
+      "travelActual": 237.0,
+      "carActual": 44.3,
+      "totalActual": 281.3,
+      "janAprTravelQuota": 0,
+      "janAprCarQuota": 0,
+      "periodTravelQuota": 0,
+      "periodCarQuota": 0,
+      "periodTotalQuota": 0,
+      "periodTravelUsage": null,
+      "periodCarUsage": null,
+      "periodUsage": null,
+      "periodTravelRemaining": -237.0,
+      "periodCarRemaining": -44.3,
+      "periodRemaining": -281.3,
+      "q2TravelQuota": 0,
+      "q2CarQuota": 0,
+      "q2TravelActual": 0.0,
+      "q2CarActual": 0.0,
+      "q2TotalQuota": 0,
+      "q2TotalActual": 0.0,
+      "q2TravelUsage": null,
+      "q2CarUsage": null,
+      "q2Usage": null,
+      "q2Remaining": 0.0,
+      "collection": 0.0,
+      "target": 0.0,
+      "achievement": null,
+      "roi": null,
+      "expenseRate": null,
+      "monthly": [
+        {
+          "month": "1月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "2月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "3月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "4月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "5月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "6月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "7月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "8月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "9月",
+          "travelActual": 0.0,
+          "carActual": 0.0,
+          "totalActual": 0.0,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        },
+        {
+          "month": "10月",
+          "travelActual": 237.0,
+          "carActual": 44.3,
+          "totalActual": 281.3,
+          "travelQuota": 0.0,
+          "carQuota": 0.0,
+          "travelUsage": null,
+          "carUsage": null
+        }
+      ],
+      "collectionMonthly": [
+        {
+          "month": "1月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "2月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "3月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "4月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "5月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "6月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "7月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "8月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        }
+      ],
+      "topCities": [],
+      "topRoutes": [],
+      "topRoutesByCount": [],
+      "recordCount": 2,
+      "averagePerRecord": 140.65,
+      "negativeRecordCount": 0,
+      "negativeAmount": 0.0,
+      "cityCount": 0,
+      "routeCount": 0,
+      "byType": {
+        "酒店": 237.0,
+        "用车": 44.3
+      },
+      "tags": [
+        "暂无异常"
       ]
     },
     {
@@ -5707,20 +6278,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 11729.0,
-      "carActual": 3061.54,
-      "totalActual": 14790.54,
+      "travelActual": 15219.0,
+      "carActual": 3195.28,
+      "totalActual": 18414.28,
       "janAprTravelQuota": 4000.0,
       "janAprCarQuota": 500.0,
-      "periodTravelQuota": 24000.0,
-      "periodCarQuota": 3000.0,
-      "periodTotalQuota": 27000.0,
-      "periodTravelUsage": 0.48870833333333336,
-      "periodCarUsage": 1.0205133333333332,
-      "periodUsage": 0.5477977777777777,
-      "periodTravelRemaining": 12271.0,
-      "periodCarRemaining": -61.54,
-      "periodRemaining": 12209.46,
+      "periodTravelQuota": 28000.0,
+      "periodCarQuota": 3500.0,
+      "periodTotalQuota": 31500.0,
+      "periodTravelUsage": 0.5435357142857142,
+      "periodCarUsage": 0.9129371428571428,
+      "periodUsage": 0.5845803174603175,
+      "periodTravelRemaining": 12781.0,
+      "periodCarRemaining": 304.72,
+      "periodRemaining": 13085.72,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 6893.0,
@@ -5826,6 +6397,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.725,
           "carUsage": 1.8998199999999998
+        },
+        {
+          "month": "10月",
+          "travelActual": 3490.0,
+          "carActual": 133.74,
+          "totalActual": 3623.74,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.8725,
+          "carUsage": 0.26748
         }
       ],
       "collectionMonthly": [
@@ -5879,6 +6460,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -5946,16 +6533,16 @@
           "value": 21
         }
       ],
-      "recordCount": 235,
-      "averagePerRecord": 62.93846808510638,
+      "recordCount": 275,
+      "averagePerRecord": 66.96101818181818,
       "negativeRecordCount": 3,
       "negativeAmount": 77.81,
       "cityCount": 8,
       "routeCount": 20,
       "byType": {
-        "用车": 3061.54,
+        "用车": 3195.28,
         "酒店": 574.0,
-        "火车": 11155.0
+        "火车": 14645.0
       },
       "tags": [
         "到访城市多"
@@ -5969,20 +6556,20 @@
       "category": "非直接回款角色",
       "risk": "低",
       "riskScore": 0,
-      "travelActual": 41173.23,
-      "carActual": 2001.64,
-      "totalActual": 43174.87,
+      "travelActual": 49170.21,
+      "carActual": 2245.12,
+      "totalActual": 51415.33,
       "janAprTravelQuota": 24000.0,
       "janAprCarQuota": 2800.0,
-      "periodTravelQuota": 54000.0,
-      "periodCarQuota": 6300.0,
-      "periodTotalQuota": 60300.0,
-      "periodTravelUsage": 0.7624672222222222,
-      "periodCarUsage": 0.3177206349206349,
-      "periodUsage": 0.7160011608623548,
-      "periodTravelRemaining": 12826.77,
-      "periodCarRemaining": 4298.36,
-      "periodRemaining": 17125.13,
+      "periodTravelQuota": 60000.0,
+      "periodCarQuota": 7000.0,
+      "periodTotalQuota": 67000.0,
+      "periodTravelUsage": 0.8195034999999998,
+      "periodCarUsage": 0.32073142857142856,
+      "periodUsage": 0.7673929850746268,
+      "periodTravelRemaining": 10829.79,
+      "periodCarRemaining": 4754.88,
+      "periodRemaining": 15584.67,
       "q2TravelQuota": 18000.0,
       "q2CarQuota": 2100.0,
       "q2TravelActual": 14610.5,
@@ -6088,6 +6675,16 @@
           "carQuota": 700.0,
           "travelUsage": 1.0875,
           "carUsage": 0.4623428571428571
+        },
+        {
+          "month": "10月",
+          "travelActual": 7996.98,
+          "carActual": 243.48,
+          "totalActual": 8240.46,
+          "travelQuota": 6000.0,
+          "carQuota": 700.0,
+          "travelUsage": 1.33283,
+          "carUsage": 0.34782857142857143
         }
       ],
       "collectionMonthly": [
@@ -6144,16 +6741,22 @@
           "collection": null,
           "target": null,
           "achievement": null
+        },
+        {
+          "month": "10月",
+          "collection": null,
+          "target": null,
+          "achievement": null
         }
       ],
       "topCities": [
         {
           "name": "济南市",
-          "value": 13450.52
+          "value": 14580.52
         },
         {
           "name": "成都市",
-          "value": 6809.15
+          "value": 7709.15
         },
         {
           "name": "潍坊市",
@@ -6174,12 +6777,12 @@
       ],
       "topRoutes": [
         {
-          "name": "济南市-成都市",
-          "value": 2420.0
+          "name": "成都市-济南市",
+          "value": 3460.0
         },
         {
-          "name": "成都市-济南市",
-          "value": 2330.0
+          "name": "济南市-成都市",
+          "value": 3320.0
         },
         {
           "name": "三亚市-济南市",
@@ -6208,17 +6811,17 @@
           "value": 8
         }
       ],
-      "recordCount": 192,
-      "averagePerRecord": 224.8691145833333,
+      "recordCount": 219,
+      "averagePerRecord": 234.77319634703193,
       "negativeRecordCount": 2,
       "negativeAmount": 600.0,
       "cityCount": 19,
       "routeCount": 44,
       "byType": {
-        "酒店": 22902.73,
-        "火车": 6763.5,
-        "用车": 2001.64,
-        "国内机票": 11507.0
+        "酒店": 28545.71,
+        "火车": 7087.5,
+        "用车": 2245.12,
+        "国内机票": 13537.0
       },
       "tags": [
         "到访城市多"
@@ -6232,20 +6835,20 @@
       "category": "稳健型",
       "risk": "低",
       "riskScore": 2,
-      "travelActual": 31711.5,
-      "carActual": 4149.14,
-      "totalActual": 35860.64,
+      "travelActual": 34002.5,
+      "carActual": 4690.95,
+      "totalActual": 38693.45,
       "janAprTravelQuota": 10000.0,
       "janAprCarQuota": 2000.0,
-      "periodTravelQuota": 30000.0,
-      "periodCarQuota": 4500.0,
-      "periodTotalQuota": 34500.0,
-      "periodTravelUsage": 1.05705,
-      "periodCarUsage": 0.922031111111111,
-      "periodUsage": 1.0394388405797101,
-      "periodTravelRemaining": -1711.5,
-      "periodCarRemaining": 350.86,
-      "periodRemaining": -1360.64,
+      "periodTravelQuota": 34000.0,
+      "periodCarQuota": 5000.0,
+      "periodTotalQuota": 39000.0,
+      "periodTravelUsage": 1.0000735294117646,
+      "periodCarUsage": 0.9381899999999997,
+      "periodUsage": 0.9921397435897436,
+      "periodTravelRemaining": -2.5,
+      "periodCarRemaining": 309.05,
+      "periodRemaining": 306.55,
       "q2TravelQuota": 12000.0,
       "q2CarQuota": 1500.0,
       "q2TravelActual": 10980.5,
@@ -6351,6 +6954,16 @@
           "carQuota": 500.0,
           "travelUsage": 0.73925,
           "carUsage": 1.1472799999999999
+        },
+        {
+          "month": "10月",
+          "travelActual": 2291.0,
+          "carActual": 541.81,
+          "totalActual": 2832.81,
+          "travelQuota": 4000.0,
+          "carQuota": 500.0,
+          "travelUsage": 0.57275,
+          "carUsage": 1.0836199999999998
         }
       ],
       "collectionMonthly": [
@@ -6404,6 +7017,12 @@
         },
         {
           "month": "9月",
+          "collection": null,
+          "target": null,
+          "achievement": null
+        },
+        {
+          "month": "10月",
           "collection": null,
           "target": null,
           "achievement": null
@@ -6471,20 +7090,20 @@
           "value": 21
         }
       ],
-      "recordCount": 405,
-      "averagePerRecord": 88.54479012345679,
+      "recordCount": 458,
+      "averagePerRecord": 84.48351528384279,
       "negativeRecordCount": 3,
       "negativeAmount": 239.5,
       "cityCount": 26,
       "routeCount": 74,
       "byType": {
-        "酒店": 13073.0,
-        "火车": 13469.5,
-        "用车": 4149.14,
+        "酒店": 14054.0,
+        "火车": 14779.5,
+        "用车": 4690.95,
         "国内机票": 5169.0
       },
       "tags": [
-        "1–9月额度超额",
+        "1–10月额度预警",
         "到访城市多"
       ]
     }
