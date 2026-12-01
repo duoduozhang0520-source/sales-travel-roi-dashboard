@@ -4,23 +4,23 @@
   "period": "2026年1-11月",
   "notes": {
     "expense": "企业支付净额，全状态正负冲抵",
-    "collection": "城市经理回款与目标数据当前覆盖1–7月，8–11月待更新",
+    "collection": "城市经理回款与目标数据当前覆盖1–10月，11月待更新",
     "quota": "1–4月使用月度额度；5–10月使用对应季度额度；11月按用户确认沿用8–10月季度额度÷3的月均标准"
   },
   "summary": {
     "people": 25,
     "expensePeople": 24,
-    "directPeople": 13,
+    "directPeople": 14,
     "totalActual": 807204.83,
     "travelActual": 721945.24,
     "carActual": 85259.59,
-    "collection": 26164895.0,
-    "target": 32530224.0,
-    "achievement": 0.8043256941606058,
-    "roi": 53.97282869213276,
-    "expenseRate": 0.018527841216255597,
+    "collection": 33444340.0,
+    "target": 41839520.0,
+    "achievement": 0.7993480804751106,
+    "roi": 46.654712947883446,
+    "expenseRate": 0.021434061787435482,
     "highRisk": 1,
-    "efficient": 1,
+    "efficient": 2,
     "periodTravelQuota": 796000.0,
     "periodCarQuota": 115200.0,
     "periodTotalQuota": 911200.0,
@@ -129,10 +129,10 @@
       "totalActual": 63410.17,
       "travelQuota": 86000.0,
       "carQuota": 10900.0,
-      "collection": null,
-      "target": null,
-      "achievement": null,
-      "roi": null
+      "collection": 2534222.0,
+      "target": 3678573.0,
+      "achievement": 0.6889144241530615,
+      "roi": 39.965544959113025
     },
     {
       "month": "9月",
@@ -141,10 +141,10 @@
       "totalActual": 83090.86,
       "travelQuota": 86000.0,
       "carQuota": 10900.0,
-      "collection": null,
-      "target": null,
-      "achievement": null,
-      "roi": null
+      "collection": 2195776.0,
+      "target": 2839022.0,
+      "achievement": 0.7734269054625149,
+      "roi": 26.426203796663074
     },
     {
       "month": "10月",
@@ -153,10 +153,10 @@
       "totalActual": 85568.0,
       "travelQuota": 86000.0,
       "carQuota": 10900.0,
-      "collection": null,
-      "target": null,
-      "achievement": null,
-      "roi": null
+      "collection": 2549447.0,
+      "target": 2791701.0,
+      "achievement": 0.9132235149824426,
+      "roi": 29.79439743829469
     },
     {
       "month": "11月",
@@ -173,26 +173,48 @@
   ],
   "areaSummary": [
     {
+      "area": "",
+      "people": 1,
+      "travelActual": 7221.5,
+      "carActual": 1197.64,
+      "totalActual": 8419.14,
+      "periodTravelQuota": 0.0,
+      "periodCarQuota": 0.0,
+      "periodTotalQuota": 0.0,
+      "periodTravelRemaining": -7221.5,
+      "periodCarRemaining": -1197.64,
+      "periodRemaining": -8419.14,
+      "q2TravelQuota": 0,
+      "q2CarQuota": 0,
+      "q2TotalQuota": 0,
+      "q2Actual": 0.0,
+      "q2Remaining": 0.0,
+      "q2Usage": null,
+      "periodTravelUsage": null,
+      "periodCarUsage": null,
+      "periodUsage": null
+    },
+    {
       "area": "东部大区",
-      "people": 5,
-      "travelActual": 154780.41,
-      "carActual": 17456.41,
-      "totalActual": 172236.82,
+      "people": 4,
+      "travelActual": 147558.91,
+      "carActual": 16258.77,
+      "totalActual": 163817.68,
       "periodTravelQuota": 166000.0,
       "periodCarQuota": 24200.0,
       "periodTotalQuota": 190200.0,
-      "periodTravelRemaining": 11219.59,
-      "periodCarRemaining": 6743.59,
-      "periodRemaining": 17963.18,
+      "periodTravelRemaining": 18441.09,
+      "periodCarRemaining": 7941.23,
+      "periodRemaining": 26382.32,
       "q2TravelQuota": 48000.0,
       "q2CarQuota": 6600.0,
       "q2TotalQuota": 54600.0,
       "q2Actual": 41575.19,
       "q2Remaining": 13024.81,
       "q2Usage": 0.7614503663003663,
-      "periodTravelUsage": 0.932412108433735,
-      "periodCarUsage": 0.7213392561983472,
-      "periodUsage": 0.9055563617245006
+      "periodTravelUsage": 0.8889090963855422,
+      "periodCarUsage": 0.6718500000000001,
+      "periodUsage": 0.8612916929547844
     },
     {
       "area": "北部大区",
@@ -316,11 +338,11 @@
       "q2CarUsage": 0.5871999999999999,
       "q2Usage": 0.28133925925925923,
       "q2Remaining": 9701.92,
-      "collection": 992579.0,
-      "target": 1115484.0,
-      "achievement": 0.889819127840471,
-      "roi": 76.57299660868411,
-      "expenseRate": 0.013059434060160451,
+      "collection": 1222702.0,
+      "target": 1254805.0,
+      "achievement": 0.9744159451070087,
+      "roi": 94.32594896671326,
+      "expenseRate": 0.010601536596815906,
       "monthly": [
         {
           "month": "1月",
@@ -478,20 +500,20 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 230123.0,
+          "target": 139321.0,
+          "achievement": 1.6517466857114147
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
+          "collection": 0.0,
+          "target": 0.0,
           "achievement": null
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
+          "collection": 0.0,
+          "target": 0.0,
           "achievement": null
         },
         {
@@ -610,11 +632,11 @@
       "q2CarUsage": 0.98536,
       "q2Usage": 1.2011511111111113,
       "q2Remaining": -2715.54,
-      "collection": 1768027.0,
-      "target": 2707013.0,
-      "achievement": 0.6531283743373231,
-      "roi": 72.23492170107374,
-      "expenseRate": 0.01384371958120549,
+      "collection": 2540422.0,
+      "target": 3933647.0,
+      "achievement": 0.6458184987112469,
+      "roi": 73.63019147915584,
+      "expenseRate": 0.013581385297403343,
       "monthly": [
         {
           "month": "1月",
@@ -772,21 +794,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 146031.0,
+          "target": 396751.0,
+          "achievement": 0.36806712522463714
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 275363.0,
+          "target": 529578.0,
+          "achievement": 0.519966841522873
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 351001.0,
+          "target": 300305.0,
+          "achievement": 1.1688150380446547
         },
         {
           "month": "11月",
@@ -907,11 +929,11 @@
       "q2CarUsage": 0.42018,
       "q2Usage": 0.39902148148148153,
       "q2Remaining": 8113.21,
-      "collection": 2691077.0,
-      "target": 3214057.0,
-      "achievement": 0.8372835329304987,
-      "roi": 145.99322189846518,
-      "expenseRate": 0.00684963306512597,
+      "collection": 3359564.0,
+      "target": 4060001.0,
+      "achievement": 0.8274786139215237,
+      "roi": 165.05150668348838,
+      "expenseRate": 0.006058714761796471,
       "monthly": [
         {
           "month": "1月",
@@ -1069,21 +1091,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 306837.0,
+          "target": 321338.0,
+          "achievement": 0.9548730620094729
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 155364.0,
+          "target": 211011.0,
+          "achievement": 0.736283890413296
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 206286.0,
+          "target": 313595.0,
+          "achievement": 0.6578102329437651
         },
         {
           "month": "11月",
@@ -1202,9 +1224,9 @@
       "q2CarUsage": null,
       "q2Usage": null,
       "q2Remaining": 0.0,
-      "collection": 182186.0,
-      "target": 237901.0,
-      "achievement": 0.7658059444895146,
+      "collection": 222774.0,
+      "target": 243314.0,
+      "achievement": 0.9155823339388609,
       "roi": null,
       "expenseRate": 0.0,
       "monthly": [
@@ -1364,21 +1386,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 10284.0,
+          "target": 4183.0,
+          "achievement": 2.458522591441549
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 8689.0,
+          "target": 1229.0,
+          "achievement": 7.069975589910496
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 21615.0,
+          "target": 1.0,
+          "achievement": 21615.0
         },
         {
           "month": "11月",
@@ -1433,11 +1455,11 @@
       "q2CarUsage": 0.9311933333333333,
       "q2Usage": 1.068854074074074,
       "q2Remaining": -929.53,
-      "collection": 2286688.0,
-      "target": 2608758.0,
-      "achievement": 0.8765427839607967,
-      "roi": 69.9622452164016,
-      "expenseRate": 0.014293423501588324,
+      "collection": 2604171.0,
+      "target": 3537859.0,
+      "achievement": 0.7360867123308192,
+      "roi": 53.57352473158937,
+      "expenseRate": 0.018665936299882,
       "monthly": [
         {
           "month": "1月",
@@ -1595,21 +1617,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 94911.0,
+          "target": 674189.0,
+          "achievement": 0.14077803108623843
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 108152.0,
+          "target": 138174.0,
+          "achievement": 0.7827232330250264
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 114420.0,
+          "target": 116738.0,
+          "achievement": 0.9801435693604482
         },
         {
           "month": "11月",
@@ -1729,11 +1751,11 @@
       "q2CarUsage": 0.6608066666666667,
       "q2Usage": 0.6680977777777778,
       "q2Remaining": 4480.68,
-      "collection": 2221595.0,
-      "target": 1985524.0,
-      "achievement": 1.1188960697528714,
-      "roi": 246.31513240466023,
-      "expenseRate": 0.004059839889808898,
+      "collection": 2707336.0,
+      "target": 2568775.0,
+      "achievement": 1.0539404969294703,
+      "roi": 201.67863402962303,
+      "expenseRate": 0.00495838344409412,
       "monthly": [
         {
           "month": "1月",
@@ -1891,21 +1913,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 192469.0,
+          "target": 169018.0,
+          "achievement": 1.138748535658924
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 164617.0,
+          "target": 252144.0,
+          "achievement": 0.652868995494638
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 128655.0,
+          "target": 162089.0,
+          "achievement": 0.793730604791195
         },
         {
           "month": "11月",
@@ -2901,11 +2923,11 @@
       "q2CarUsage": 0.9947066666666667,
       "q2Usage": 1.0800044444444443,
       "q2Remaining": -1080.06,
-      "collection": 1915736.0,
-      "target": 2728585.0,
-      "achievement": 0.7020987068388926,
-      "roi": 131.3942466629081,
-      "expenseRate": 0.0076106833091824765,
+      "collection": 2549868.0,
+      "target": 3624274.0,
+      "achievement": 0.7035527667058286,
+      "roi": 98.68192819763414,
+      "expenseRate": 0.01013356769840635,
       "monthly": [
         {
           "month": "1月",
@@ -3063,21 +3085,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 171806.0,
+          "target": 278533.0,
+          "achievement": 0.6168245773391303
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 141911.0,
+          "target": 412950.0,
+          "achievement": 0.3436517738224967
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 320415.0,
+          "target": 204206.0,
+          "achievement": 1.5690773042907653
         },
         {
           "month": "11月",
@@ -3168,9 +3190,9 @@
     {
       "name": "李灵劼",
       "department": "光合新知-入校项目组/智课团队/渠道业务部/东部战区",
-      "area": "东部大区",
-      "roleType": "其他/历史人员",
-      "category": "非直接回款角色",
+      "area": "",
+      "roleType": "直接回款",
+      "category": "高效型",
       "risk": "低",
       "riskScore": 0,
       "travelActual": 7221.5,
@@ -3197,11 +3219,11 @@
       "q2CarUsage": null,
       "q2Usage": null,
       "q2Remaining": 0.0,
-      "collection": 0.0,
-      "target": 0.0,
-      "achievement": null,
-      "roi": null,
-      "expenseRate": null,
+      "collection": 401210.0,
+      "target": 355455.0,
+      "achievement": 1.1287223417872867,
+      "roi": 72.23581561241373,
+      "expenseRate": 0.013843548266493855,
       "monthly": [
         {
           "month": "1月",
@@ -3359,21 +3381,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
+          "collection": 0.0,
+          "target": 0.0,
           "achievement": null
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 190734.0,
+          "target": 141770.0,
+          "achievement": 1.3453763137476193
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 210476.0,
+          "target": 213685.0,
+          "achievement": 0.9849825677983949
         },
         {
           "month": "11月",
@@ -3492,11 +3514,11 @@
       "q2CarUsage": 0.20877333333333334,
       "q2Usage": 0.22771555555555553,
       "q2Remaining": 10425.84,
-      "collection": 3056758.0,
-      "target": 3851367.0,
-      "achievement": 0.7936813084808588,
-      "roi": 390.68443567383383,
-      "expenseRate": 0.002559610541626128,
+      "collection": 3710959.0,
+      "target": 4678438.0,
+      "achievement": 0.7932046978072596,
+      "roi": 404.7703658134873,
+      "expenseRate": 0.0024705365917543146,
       "monthly": [
         {
           "month": "1月",
@@ -3654,21 +3676,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 237284.0,
+          "target": 307780.0,
+          "achievement": 0.7709532783156801
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 231091.0,
+          "target": 323673.0,
+          "achievement": 0.7139644023443413
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 185826.0,
+          "target": 195618.0,
+          "achievement": 0.9499432567555133
         },
         {
           "month": "11月",
@@ -4675,11 +4697,11 @@
       "q2CarUsage": 0.9801266666666667,
       "q2Usage": 0.947902962962963,
       "q2Remaining": 703.31,
-      "collection": 2399957.0,
-      "target": 3092301.0,
-      "achievement": 0.7761071771473734,
-      "roi": 76.95028377528703,
-      "expenseRate": 0.012995403667649045,
+      "collection": 2965964.0,
+      "target": 3628242.0,
+      "achievement": 0.8174658691454428,
+      "roi": 69.89771149381188,
+      "expenseRate": 0.014306620039892593,
       "monthly": [
         {
           "month": "1月",
@@ -4837,21 +4859,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 175259.0,
+          "target": 204330.0,
+          "achievement": 0.8577252483727303
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 173884.0,
+          "target": 133446.0,
+          "achievement": 1.3030289405452393
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 216864.0,
+          "target": 198165.0,
+          "achievement": 1.09436075997275
         },
         {
           "month": "11月",
@@ -5848,11 +5870,11 @@
       "q2CarUsage": 0.9187066666666664,
       "q2Usage": 1.266251111111111,
       "q2Remaining": -3594.39,
-      "collection": 2230866.0,
-      "target": 2993061.0,
-      "achievement": 0.7453459852639155,
-      "roi": 58.21386726649774,
-      "expenseRate": 0.01717803758719708,
+      "collection": 3035014.0,
+      "target": 3946905.0,
+      "achievement": 0.7689604892947766,
+      "roi": 57.24146450715515,
+      "expenseRate": 0.017469853516326447,
       "monthly": [
         {
           "month": "1月",
@@ -6010,21 +6032,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 335337.0,
+          "target": 359370.0,
+          "achievement": 0.9331246347775274
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 221188.0,
+          "target": 182319.0,
+          "achievement": 1.2131922619145563
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 247623.0,
+          "target": 412155.0,
+          "achievement": 0.6008006696509808
         },
         {
           "month": "11月",
@@ -6144,11 +6166,11 @@
       "q2CarUsage": 0.9936066666666665,
       "q2Usage": 0.9805222222222222,
       "q2Remaining": 262.95,
-      "collection": 1555038.0,
-      "target": 1993244.0,
-      "achievement": 0.7801543614329204,
-      "roi": 51.09552033026285,
-      "expenseRate": 0.019571187327898098,
+      "collection": 1978707.0,
+      "target": 2495289.0,
+      "achievement": 0.7929770860208978,
+      "roi": 46.29375220214485,
+      "expenseRate": 0.021601187037797915,
       "monthly": [
         {
           "month": "1月",
@@ -6306,21 +6328,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 119628.0,
+          "target": 133144.0,
+          "achievement": 0.8984858499068678
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 123095.0,
+          "target": 144640.0,
+          "achievement": 0.851043971238938
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 180946.0,
+          "target": 224261.0,
+          "achievement": 0.8068545132680225
         },
         {
           "month": "11月",
@@ -6722,11 +6744,11 @@
       "q2CarUsage": 0.9957866666666666,
       "q2Usage": 0.6212355555555555,
       "q2Remaining": 5113.32,
-      "collection": 1874523.0,
-      "target": 2072318.0,
-      "achievement": 0.9045537412694383,
-      "roi": 218.12605890785872,
-      "expenseRate": 0.004584504964729694,
+      "collection": 2397941.0,
+      "target": 2669969.0,
+      "achievement": 0.898115671005918,
+      "roi": 130.22181698116898,
+      "expenseRate": 0.007679204784437982,
       "monthly": [
         {
           "month": "1月",
@@ -6884,21 +6906,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 206438.0,
+          "target": 247042.0,
+          "achievement": 0.8356392840083873
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 189565.0,
+          "target": 160559.0,
+          "achievement": 1.1806563319402836
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 127415.0,
+          "target": 190050.0,
+          "achievement": 0.6704288345172323
         },
         {
           "month": "11月",
@@ -7311,11 +7333,11 @@
       "q2CarUsage": 0.9977266666666664,
       "q2Usage": 0.9242288888888889,
       "q2Remaining": 1022.91,
-      "collection": 2989865.0,
-      "target": 3930611.0,
-      "achievement": 0.7606616375927305,
-      "roi": 102.01131728487519,
-      "expenseRate": 0.009802833907216547,
+      "collection": 3747708.0,
+      "target": 4842547.0,
+      "achievement": 0.7739125712151065,
+      "roi": 96.85639300708519,
+      "expenseRate": 0.01032456370667085,
       "monthly": [
         {
           "month": "1月",
@@ -7473,21 +7495,21 @@
         },
         {
           "month": "8月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 307815.0,
+          "target": 443574.0,
+          "achievement": 0.6939428370463553
         },
         {
           "month": "9月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 212123.0,
+          "target": 207529.0,
+          "achievement": 1.0221366652371475
         },
         {
           "month": "10月",
-          "collection": null,
-          "target": null,
-          "achievement": null
+          "collection": 237905.0,
+          "target": 260833.0,
+          "achievement": 0.9120970122645524
         },
         {
           "month": "11月",

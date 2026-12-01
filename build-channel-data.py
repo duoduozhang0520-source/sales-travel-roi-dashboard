@@ -52,6 +52,7 @@ def field_text(value):
 
 latest_sets = [json.loads(path.read_text(encoding="utf-8")) for path in LATEST_FILES]
 latest = latest_sets[-1]
+latest["collection"] = json.loads((ROOT / "latest-feishu-collection.json").read_text(encoding="utf-8"))
 detail = pd.read_excel(SOURCE, sheet_name="渠道业务部部分贝通明细")
 detail = detail[detail["月份"].isin([f"{i}月" for i in range(1, 7)])].copy()
 latest_rows = []
@@ -375,7 +376,7 @@ result = {
     "period": "2026年1-11月",
     "notes": {
         "expense": "企业支付净额，全状态正负冲抵",
-        "collection": "城市经理回款与目标数据当前覆盖1–7月，8–11月待更新",
+        "collection": "城市经理回款与目标数据当前覆盖1–10月，11月待更新",
         "quota": "1–4月使用月度额度；5–10月使用对应季度额度；11月按用户确认沿用8–10月季度额度÷3的月均标准",
     },
     "summary": {
