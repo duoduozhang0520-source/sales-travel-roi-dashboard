@@ -120,6 +120,13 @@ for name in all_people:
             q2_car_actual += car_actual
         travel_month_quota = num(tq.get(f"{idx}月差旅", 0)) if tq is not None and idx <= 4 else (q2_travel_quota / 3 if idx <= 7 else q3_travel_quota / 3)
         car_month_quota = num(cq.get(f"{idx}月用车", 0)) if cq is not None and idx <= 4 else (q2_car_quota / 3 if idx <= 7 else q3_car_quota / 3)
+        # User-approved fallback for new expense personnel missing quota rows.
+        active_months = [int(str(m).replace("月", "")) for m in rows["月份"].unique()]
+        if active_months and idx >= min(active_months):
+            if tq is None:
+                travel_month_quota = 4000.0
+            if cq is None:
+                car_month_quota = 500.0
         monthly.append(
             {
                 "month": month,
@@ -137,6 +144,8 @@ for name in all_people:
     jan_apr_car_quota = sum(num(cq.get(f"{i}月用车", 0)) for i in range(1, 5)) if cq is not None else 0
     period_travel_quota = jan_apr_travel_quota + q2_travel_quota + q3_travel_quota * 4 / 3
     period_car_quota = jan_apr_car_quota + q2_car_quota + q3_car_quota * 4 / 3
+    period_travel_quota = sum(m["travelQuota"] for m in monthly)
+    period_car_quota = sum(m["carQuota"] for m in monthly)
 
     collection_monthly = []
     collection_total = 0.0
