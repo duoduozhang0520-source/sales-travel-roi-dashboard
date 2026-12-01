@@ -7,8 +7,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT.parent / "source-data" / "分贝通明细全年_2026-07-23_1618.xlsx"
-LATEST_FILES = [ROOT / f"latest-feishu-{m}.json" for m in (7, 8, 9, 10)]
-MONTHS = [f"{i}月" for i in range(1, 11)]
+LATEST_FILES = [ROOT / f"latest-feishu-{m}.json" for m in (7, 8, 9, 10, 11)]
+MONTHS = [f"{i}月" for i in range(1, 12)]
 TRAVEL_TYPES = {"国内机票", "火车", "酒店"}
 MGMT_SUPPORT = {"董乾", "杨巍巍", "熊楠星", "李长玉", "岳家璇"}
 BIZ_DEV = {"王奉禄", "李铖杰"}
@@ -134,8 +134,8 @@ for name in all_people:
 
     jan_apr_travel_quota = sum(num(tq.get(f"{i}月差旅", 0)) for i in range(1, 5)) if tq is not None else 0
     jan_apr_car_quota = sum(num(cq.get(f"{i}月用车", 0)) for i in range(1, 5)) if cq is not None else 0
-    period_travel_quota = jan_apr_travel_quota + q2_travel_quota + q3_travel_quota
-    period_car_quota = jan_apr_car_quota + q2_car_quota + q3_car_quota
+    period_travel_quota = jan_apr_travel_quota + q2_travel_quota + q3_travel_quota * 4 / 3
+    period_car_quota = jan_apr_car_quota + q2_car_quota + q3_car_quota * 4 / 3
 
     collection_monthly = []
     collection_total = 0.0
@@ -205,10 +205,10 @@ for name in all_people:
     q2_usage = q2_total_actual / q2_total_quota if q2_total_quota else None
     if period_usage is not None and period_usage > 1:
         score += 2
-        tags.append("1–10月额度超额")
+        tags.append("1–11月额度超额")
     elif period_usage is not None and period_usage > 0.8:
         score += 2
-        tags.append("1–10月额度预警")
+        tags.append("1–11月额度预警")
     if len(city_counter) >= 4:
         tags.append("到访城市多")
 
@@ -370,13 +370,13 @@ total_target = sum((x["target"] or 0) for x in monthly_summary)
 comparable_actual = sum(x["totalActual"] for x in monthly_summary if x["collection"] is not None)
 
 result = {
-    "generatedAt": "2026-11-02",
+    "generatedAt": "2026-12-01",
     "source": "飞书多维表格：分贝通明细全年",
-    "period": "2026年1-10月",
+    "period": "2026年1-11月",
     "notes": {
         "expense": "企业支付净额，全状态正负冲抵",
-        "collection": "城市经理回款与目标数据当前覆盖1–7月，8–10月待更新",
-        "quota": "1–4月使用月度额度；5–7月使用完整季度额度；8–10月按8–10月季度额度全额折算",
+        "collection": "城市经理回款与目标数据当前覆盖1–7月，8–11月待更新",
+        "quota": "1–4月使用月度额度；5–10月使用对应季度额度；11月按用户确认沿用8–10月季度额度÷3的月均标准",
     },
     "summary": {
         "people": len(people),
